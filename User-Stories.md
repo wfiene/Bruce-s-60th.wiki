@@ -18,3 +18,17 @@ Route "/login"
 - The login form should ask me for my email and password
 - Upon successful competition I should be redirected to the home page
 - Otherwise I should be shown validators that match the errors
+
+# Home
+The home page will have an RSVP list, links and information about the venue and artists playing. There will also be a tab for lodging options close by.
+
+# Pictures
+As a logged in user, I would like to be able to add pictures of memories with Bruce.
+
+Routes "/pictures" "/pictures/:id" "/pictures/:id/delete"
+- An picture should be able to be deleted.
+
+# Chat
+As a logged in user I would like to be able to chat with other user to coordinate plans and discuss the details.
+
+- A chat should be able to be edited and deleted by the user who sent the chat
